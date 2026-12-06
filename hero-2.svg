@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 700' width='1200' height='700'>
+<rect width='1200' height='700' fill='#1d2d50'/>
+<rect x='700' y='90' width='420' height='520' rx='30' fill='#2a9d8f' opacity='.8' transform='rotate(8 910 350)'/>
+<rect x='760' y='150' width='300' height='400' rx='24' fill='#fbf7f2' opacity='.9' transform='rotate(8 910 350)'/>
+<rect x='800' y='200' width='220' height='22' rx='11' fill='#ff6b4a' transform='rotate(8 910 350)'/>
+<rect x='800' y='245' width='160' height='16' rx='8' fill='#14213d' opacity='.4' transform='rotate(8 910 350)'/>
+<circle cx='120' cy='120' r='160' fill='#ffb703' opacity='.25'/></svg>

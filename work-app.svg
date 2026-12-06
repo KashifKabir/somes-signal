@@ -1,0 +1,9 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600' width='800' height='600'><rect width='800' height='600' fill='#edf2fb'/>
+<rect x='90' y='90' width='620' height='400' rx='18' fill='white' stroke='#14213d' stroke-width='4'/>
+<rect x='90' y='90' width='620' height='50' rx='18' fill='#14213d'/>
+<circle cx='125' cy='115' r='8' fill='#ff6b4a'/><circle cx='150' cy='115' r='8' fill='#ffb703'/><circle cx='175' cy='115' r='8' fill='#2a9d8f'/>
+<text x='130' y='230' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='46' font-weight='800' fill='#14213d'>Notes that</text>
+<text x='130' y='285' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='46' font-weight='800' fill='#ff6b4a'>think with you.</text>
+<rect x='130' y='330' width='190' height='54' rx='27' fill='#14213d'/>
+<text x='160' y='365' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='20' font-weight='700' fill='white'>Try Fieldnote</text>
+<rect x='470' y='200' width='190' height='240' rx='14' fill='#2a9d8f' opacity='.25'/></svg>

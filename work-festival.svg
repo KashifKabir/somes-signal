@@ -1,0 +1,6 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600' width='800' height='600'><rect width='800' height='600' fill='#2b2d42'/>
+<circle cx='400' cy='250' r='170' fill='#ffb703'/>
+<g stroke='#ff6b4a' stroke-width='10'><line x1='170' y1='250' x2='630' y2='250'/>
+<line x1='200' y1='300' x2='600' y2='300'/><line x1='240' y1='350' x2='560' y2='350'/></g>
+<text x='400' y='480' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='60' font-weight='800' fill='#fbf7f2'>PADUREA FEST</text>
+<text x='400' y='530' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='26' fill='#ffb703'>3 days, 2 stages, 1 forest</text></svg>

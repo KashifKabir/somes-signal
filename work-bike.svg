@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600' width='800' height='600'><rect width='800' height='600' fill='#cfe8e4'/>
+<rect x='270' y='60' width='260' height='480' rx='36' fill='#14213d'/>
+<rect x='285' y='100' width='230' height='400' rx='10' fill='#fbf7f2'/>
+<rect x='285' y='100' width='230' height='230' fill='#2a9d8f'/>
+<circle cx='350' cy='260' r='38' stroke='#14213d' stroke-width='8' fill='none'/>
+<circle cx='450' cy='260' r='38' stroke='#14213d' stroke-width='8' fill='none'/>
+<path d='M350 260 L390 200 L450 260 M390 200 L420 200' stroke='#14213d' stroke-width='8' fill='none' stroke-linecap='round'/>
+<text x='300' y='375' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='24' font-weight='700' fill='#14213d'>Ride the city.</text>
+<text x='300' y='410' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='18' fill='#14213d'>VeloCluj, first hour free</text>
+<rect x='300' y='440' width='120' height='36' rx='18' fill='#ff6b4a'/>
+<text x='322' y='464' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='white'>Book now</text></svg>
